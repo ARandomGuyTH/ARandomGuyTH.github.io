@@ -47,7 +47,7 @@ cv:
       - name: Software Engineering
         level: Advanced
         icon: fa-solid fa-hashtag
-        keywords: "C++, C, Python, Java, Haskell, GLSL, , Quantum Teleportation"
+        keywords: "C++, C, Python, Java, Haskell, GLSL"
 
     Languages:
       - name: English
