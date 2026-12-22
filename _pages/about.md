@@ -27,4 +27,3 @@ latest_posts:
 ---
 
 2nd Year Mathematics and Computer Science at the University of Bristol. Interested in Linear Algebra, Probability Theory, Computer Graphics and Computer Languages.
-
