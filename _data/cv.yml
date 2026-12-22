@@ -1,10 +1,7 @@
 cv:
   name: Eoin Rodrigues
-  label: Mathematician and Computer Scientist
   email: rodrigueseoin@gmail.com
-  location: Bristol
-  image: ""
-  summary: Student based in Bristol and Essex
+  location: Bristol, Essex
 
   social_networks:
     - network: GitHub
