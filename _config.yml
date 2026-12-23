@@ -207,8 +207,6 @@ collections:
     output: false
   projects:
     output: true
-  teachings:
-    output: false
 
 # -----------------------------------------------------------------------------
 # Jekyll settings
