@@ -7,8 +7,8 @@ nav_order: 4
 collection: books
 ---
 
-> What an astonishing thing a book is. It's a flat object made from a tree with flexible parts on which are imprinted lots of funny dark squiggles. But one glance at it and you're inside the mind of another person, maybe somebody dead for thousands of years. Across the millennia, an author is speaking clearly and silently inside your head, directly to you. Writing is perhaps the greatest of human inventions, binding together people who never knew each other, citizens of distant epochs. Books break the shackles of time. A book is proof that humans are capable of working magic.
+> I always tried to take the fastest route in this Steel Ball Run race, but the shortest route was a detour. It was the detour that was our shortest path. It's been true the whole time we've been crossing this continent and because of you, we were able to take that route. 
 >
-> -- Carl Sagan, Cosmos, Part 11: The Persistence of Memory (1980)
+> -- Gyro Zepelli, Jojo's Bizarre Adventure, Part 7: Steel Ball Run (2010), Hirohiko Araki
 
 ## Books that I am reading, have read, or will read
