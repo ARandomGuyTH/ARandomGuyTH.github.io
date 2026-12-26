@@ -8,9 +8,9 @@ isbn: 9781612931128 # use ISBN to fetch cover (if no `olid` is provided, dashes 
 categories: fiction christmas drama
 tags: top-100 classic novella
 buy_link:
-date: 2026-12-26
-started:
-finished:
+date: 2024-12-26
+started: 2024-08-13
+finished: 2024-09-06
 released: 1861
 stars: 4
 goodreads_review:
