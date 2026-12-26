@@ -14,5 +14,5 @@ finished:
 released: 1861
 stars:
 goodreads_review:
-status: interested
+status: Interested
 ---
