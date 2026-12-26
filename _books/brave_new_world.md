@@ -8,12 +8,11 @@ isbn: # use ISBN to fetch cover (if no `olid` is provided, dashes are optional)
 categories: dystopian fiction political satirical
 tags: top-100 classic
 buy_link:
-date: 
-started: 
+date: 26-12-2026
+started:
 finished:
 released: 1932
-stars: 
+stars:
 goodreads_review:
 status: will read
 ---
-
