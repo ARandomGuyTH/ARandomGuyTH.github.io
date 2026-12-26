@@ -19,4 +19,6 @@ status: Reading
 
 “This story is the tale of me starting to walk. Not in the physical sense... but in an adolescence-to-adulthood sort of way... My name is Johnny Joestar.”
 
+Story follows a paraplegic ex-horse jockey following a master of 'the spin' - a mysterious power - across America in a horse race in order to learn how to walk again. However, along the way our two main characters uncover a hidden conspiracy behind the race that threaten our protagonists' motivations.
+
 Potentially the best manga ever released. Interesting premise, incredibly well done fights and a great collection of characters each with their own fleshed out motivations and personalities. The relationship between the two main characters is incredibly well written - potentially one of the best written male friendships in manga. Finally, the art is beautiful, this is when Araki's art truly peaks, there are so many detailed, iconic manga panels and every single cover art uses colour, poses and composition extremely well.
