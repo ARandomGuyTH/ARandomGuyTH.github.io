@@ -14,5 +14,5 @@ finished:
 released: 1932
 stars:
 goodreads_review:
-status: will read
+status: interested
 ---

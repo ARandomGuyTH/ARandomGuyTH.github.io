@@ -2,7 +2,7 @@
 layout: book-review
 title: Great Expectations
 author: Charles Dickens
-cover: 
+cover:
 olid: OL47677922M # use Open Library ID to fetch cover (if no `cover` is provided)
 isbn: # use ISBN to fetch cover (if no `olid` is provided, dashes are optional)
 categories: fiction bildungsroman coming-of-age
@@ -14,5 +14,5 @@ finished:
 released: 1861
 stars:
 goodreads_review:
-status: will read
+status: interested
 ---
