@@ -8,7 +8,7 @@ isbn: 9781640320345 # use ISBN to fetch cover (if no `olid` is provided, dashes 
 categories: gothic fiction
 tags: top-100 classic
 buy_link:
-date: 26-12-2026
+date: 2026-12-26
 started: 12-05-2024
 finished: 17-06-2024
 released: 1886
