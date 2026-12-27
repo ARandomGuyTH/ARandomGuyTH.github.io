@@ -1,6 +1,6 @@
 ---
 layout: book-review
-title: Jojo's Bizarre Adventure, Part 7, Steel Ball Run (2010)
+title: Jojo's Bizarre Adventure, Part 7, Steel Ball Run
 author: Hirohiko Araki
 cover: assets/img/book_covers/steel_ball_run_cover.jpg
 olid: OL40292419M # use Open Library ID to fetch cover (if no `cover` is provided)
