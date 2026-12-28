@@ -17,4 +17,6 @@ goodreads_review:
 status: Finished
 ---
 
+"I wear the chain I forged in life," replied the Ghost. "I made it link by link, and yard by yard; I girded it on of my own free will, and of my own free will I wore it.
+
 A heartwarming christmas story and a good critique on Malthusian economics.
